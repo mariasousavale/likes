@@ -1,7 +1,7 @@
 body{
     margin: 8;
     height: 100vh;
- background-color: aqua;
+ background-color: rgb(155, 191, 191);
 display: flex;
 justify-content: center;
 align-items: center;
@@ -10,7 +10,7 @@ main{
 width: 400px;
 padding: 30px;
 text-align: center;
-background-color: blue;
+background-color: rgb(105, 105, 182);
 border-radius: 12px;
 box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
